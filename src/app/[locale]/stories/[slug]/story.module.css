@@ -1,0 +1,85 @@
+.page {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 1rem;
+}
+
+.topNav {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.title {
+  color: var(--blue);
+  font-size: clamp(1.75rem, 5vw, 3rem);
+  line-height: 1.1;
+  margin: 0 0 0.5rem;
+}
+
+.intro {
+  font-size: 1.125rem;
+  margin: 0 0 1.5rem;
+}
+
+.figure {
+  margin: 0 0 1.5rem;
+}
+
+/* Keep the photo's original proportions; never crop, never overflow. */
+.photo {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.caption {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 1rem;
+  font-size: 0.875rem;
+  padding-top: 0.5rem;
+  border-top: 1px solid var(--gray-blue);
+}
+
+/* Terracotta text on ivory is only 3.06:1, so it is used as a border, not text color. */
+.devTag {
+  color: var(--navy);
+  border-left: 4px solid var(--terracotta);
+  padding-left: 0.5rem;
+}
+
+.meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem 2rem;
+  margin: 0 0 1.5rem;
+}
+
+.meta dt {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.meta dd {
+  margin: 0;
+  font-weight: 600;
+}
+
+.body {
+  max-width: 65ch;
+  font-size: 1.0625rem;
+  line-height: 1.7;
+}
+
+.contributor {
+  font-style: italic;
+}
+
+@media (min-width: 768px) {
+  .page {
+    padding: 2rem;
+  }
+}
