@@ -1,4 +1,4 @@
-# Story page sandbox (Hanna)
+# Story page sandbox (Hannah)
 
 Practice project for the Chimbote bilingual story page, built before Oscar's
 repo skeleton exists. Next.js 16 (App Router, TypeScript).
